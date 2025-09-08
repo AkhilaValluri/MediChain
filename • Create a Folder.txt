@@ -1,0 +1,17 @@
+• Create a Folder 
+• Open in vscode
+• In terminal -> npm install truffle 
+• truffle init -> We get all the required  folders like contrant
+• In contract folder create a file with .sol extension.
+• Paste the solidity smart code
+• In terminal truffle complie -> in build folder we get the .json file which contains the ABI Code.
+• Migrations folder -> creata  a file with .json extension and paste the deployment code.
+• In the test folder -> create a frontend.html
+• Paste the abicode in thr html.
+• In terminal-> truffle migrate 
+• In terminal we get the contract address
+• Copy the contract address and paste in the frontend.
+In config.json remove the comments for development-> 7545 change 
+Sol version - 0.8.0
+
+• Go live
